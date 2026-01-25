@@ -6,7 +6,7 @@ import (
 	"log"
 	"os"
 
-	"sliplane.io/datapacket"
+	"github.com/sliplane/datapacket-go"
 )
 
 func main() {

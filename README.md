@@ -1,13 +1,13 @@
 # Unofficial DataPacket Go SDK
 
-[![Go Reference](https://pkg.go.dev/badge/sliplane.io/datapacket.svg)](https://pkg.go.dev/sliplane.io/datapacket)
+[![Go Reference](https://pkg.go.dev/badge/github.com/sliplane/datapacket-go.svg)](https://pkg.go.dev/github.com/sliplane/datapacket-go)
 
 Go client for the [DataPacket API](https://api.datapacket.com/).
 
 ## Installation
 
 ```bash
-go get sliplane.io/datapacket
+go get github.com/sliplane/datapacket-go
 ```
 
 ## Usage
